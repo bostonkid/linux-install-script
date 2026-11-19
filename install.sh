@@ -22,6 +22,9 @@ sudo apt install -y \
     rxvt-unicode \
     axel \
     fastfetch \
+    firefox-esr \
+    vlc \
+    chromium \
     rofi
 
 # 4. Install "The Glue" (Utilities to make i3 usable)
